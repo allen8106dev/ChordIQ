@@ -1,0 +1,31 @@
+name: chord_detector
+description: A chord detection and transposition app
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  permission_handler: ^11.0.1
+  fftea: ^1.0.0
+  provider: ^6.1.1
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "app_icon.png"
+  adaptive_icon_background: "#000000"
+  adaptive_icon_foreground: "app_icon.png"
+  remove_alpha_ios: true
+
+flutter:
+  uses-material-design: true
